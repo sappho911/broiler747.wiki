@@ -1,5 +1,4 @@
-[# Welcome to the **broiler747** project.](url)
-***
+[Welcome to the **broiler747** project.](url)
 
 Welcome to the **broiler747** project. This chapter provides an overview of the structure and development principles of this project.
 
